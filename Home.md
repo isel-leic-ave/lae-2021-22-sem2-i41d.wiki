@@ -5,4 +5,4 @@
 * [Evaluation _em português_](evaluation)
 * [Bibliography and Tools](bibliography)
 * [Homeworks](homework)
-* Workouts, i.e. [jsonaif](jsonaif)
+* Workouts, i.e. [jsonaif](https://github.com/isel-leic-ave/jsonaif)
