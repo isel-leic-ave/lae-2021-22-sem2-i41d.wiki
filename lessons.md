@@ -23,6 +23,7 @@
 * Java syntax similar to C and C++.
 * Interoperability Java <> Kotlin supported by JVM.
 * Distinguish between Programming Language `<versus>` VM
+* [CLASSPATH](https://kotlinlang.org/docs/compiler-reference.html#kotlin-jvm-compiler-options)
 
 ## <a name="aula-02">Lesson 02 - Components and Metadata</a>
 
