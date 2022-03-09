@@ -4,7 +4,7 @@ Share your code with user `fmcarvalho` in a private Github repository named `ise
 
 Implement the `Point.java` (equivalent to `Point.kt`) and use it in an `App.kt` program.
 
-## Homework 02 - Kotlin Type System and Java interoperability (_8-3-2022_)
+## Homework 02 - Kotlin Type System and Java interoperability (11-3-2022_)
 
 Consider the following definition of `Point` class and its client application `App`, both in Kotlin. Build, run `AppKt.class` and check its output.
 
