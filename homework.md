@@ -4,7 +4,7 @@ Share your code with user `fmcarvalho` in a private Github repository named `ise
 
 Implement the `Point.java` (equivalent to `Point.kt`) and use it in an `App.kt` program.
 
-## Homework 02 - Kotlin Type System and Java interoperability (11-3-2022_)
+## Homework 02 - Kotlin Type System and Java interoperability (_8-3-2022_)
 
 Consider the following definition of `Point` class and its client application `App`, both in Kotlin. Build, run `AppKt.class` and check its output.
 
@@ -39,6 +39,16 @@ fun main() {
 </td>
 </tr>
 </table>
+
+## Homework 03 - Kotlin Reflection (_14-3-2022_)
+
+Implement a `fun inspectKlass(klass: KClass<*>)` that prints the qualified name of `klass`
+followed by its properties and member functions.
+
+1. For each function it should print its return type and parameters.
+
+2. For each parameterless function it should present its invocation result through `call()`. For functions requiring a target instance (i.e. `this`) you should create an object with `createInstance()` of `KClass` and pass it to `call()`.
+
 
 ***
 
