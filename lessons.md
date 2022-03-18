@@ -3,6 +3,8 @@
 * _11-03-2022_ - [Lesson 02 - Kotlin Type System](#aula-02)
 * _11-03-2022_ - [Lesson 03 - Components and Metadata](#aula-03)
 * _14-03-2022_ - [Lesson 04 - Programming with Metadata](#aula-04)
+* _18-03-2022_ - [Lesson 05 - Programming with Metadata](#aula-05)
+* _18-03-2022_ - [Lesson 06 - Logger](#aula-06)
 
 ---
 
@@ -97,3 +99,25 @@
 * `ClassLoader` and `URLClassLoader`
 * `loadClass(): Class`
 * `Closeable` interface and Kotlin extension `use()`
+
+## <a name="aula-05">Lesson 05 -  Programming with Metadata</a>
+
+* Inspecting functions trough Reflection API
+* `KFunction` properties: `name`, `type`, `parameters` and `instanceParameter`.
+* `KFunction` `----->*` `KParameter`
+* `KParameter` property `kind`: `INSTANCE` versus `EXTENSION_RECEIVER`
+* `KParameter` property `isOptional`
+* `KClass`::`createInstance()`
+* `KFunction`::`call()`
+***
+* Collections extensions: `map`, `filter`, `forEach`
+* Implementing a `ZipInputStream` extension `iterable()` with an explicit `Iterator` implementation.
+
+## <a name="aula-06">Lesson 06 -  Logger</a>
+
+* Distinguishing the role of `App` _domain_ `--->` `Logger` _utility_.
+* Unit tests.
+* Code coverage.
+* Decouple the _output_ into a `Printer` interface.
+* Implement `PrinterConsole` and `PrinterStringBuffer`.
+* `class Logger(val out: Printer = PrinterConsole())`
