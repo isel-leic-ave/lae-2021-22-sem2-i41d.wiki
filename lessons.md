@@ -8,7 +8,7 @@
 * _21-03-2022_ - [Lesson 07 -  Logger and interface Getter](#aula-07)
 * _25-03-2022_ - Lesson 08 -  Lab 1 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
 * _25-03-2022_ - Lesson 09 -  Lab 2 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
-
+* _01-04-2022_ - [Lesson 10 - Annotations](#aula-10)
 ---
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
@@ -133,3 +133,7 @@
 * Distinct implementations: `createGetterProperties`, `createGetterFunctions`, ...
 
 <a href="https://yuml.me/edit/64c173ef"><img src="logger.svg"></a>
+
+## <a name="aula-10">Lesson 10 -  Annotations</a>
+
+<a href="http://yuml.me/preview/75a5b181"><img src="https://yuml.me/75a5b181.svg"></a>
