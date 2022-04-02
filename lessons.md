@@ -8,7 +8,10 @@
 * _21-03-2022_ - [Lesson 07 -  Logger and interface Getter](#aula-07)
 * _25-03-2022_ - Lesson 08 -  Lab 1 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
 * _25-03-2022_ - Lesson 09 -  Lab 2 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
-* _01-04-2022_ - [Lesson 10 - Annotations](#aula-10)
+* _28-03-2022_ - [Lesson 10 - Annotations](#aula-10)
+* _01-04-2022_ - Lesson 08 -  Lab 3 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
+* _01-04-2022_ - Lesson 09 -  Lab 4 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
+
 ---
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
@@ -136,4 +139,5 @@
 
 ## <a name="aula-10">Lesson 10 -  Annotations</a>
 
-<a href="http://yuml.me/preview/85db8617"><img src="https://yuml.me/85db8617.svg"></a>
+* [Annotations](https://kotlinlang.org/docs/annotations.html)
+<a href="http://yuml.me/preview/41876495"><img src="https://yuml.me/41876495.svg"></a>
