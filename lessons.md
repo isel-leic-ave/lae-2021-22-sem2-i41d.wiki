@@ -157,7 +157,7 @@
    and it is able to compare instances of type represented by `klass`, according
    to the properties which are **both**: `Comparable` and annotated with
    `Comparison`.
-   Notice that you should compare respecting the order sepcified in annotation.
+   Notice that you should compare respecting the order specified in annotation.
    Example:
 
 <table>
