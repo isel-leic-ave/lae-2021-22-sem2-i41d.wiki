@@ -11,6 +11,10 @@
 * _28-03-2022_ - [Lesson 10 - Annotations](#aula-10)
 * _01-04-2022_ - Lesson 11 -  Lab 3 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
 * _01-04-2022_ - Lesson 12 -  Lab 4 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
+* _04-04-2022_ - [Lesson 13 -  Reflection Exercises](#aula-13)
+* _08-04-2022_ - Lesson 14 -  Lab 3 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
+* _08-04-2022_ - Lesson 15 -  Lab 4 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
+
 
 ---
 
