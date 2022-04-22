@@ -14,7 +14,8 @@
 * _04-04-2022_ - [Lesson 13 -  Reflection Exercises](#aula-13)
 * _08-04-2022_ - Lesson 14 -  Lab 5 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
 * _08-04-2022_ - Lesson 15 -  Lab 6 - [workout 1 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part1-reflection.md)
-
+* _22-04-2022_ - [Lesson 16 - Dynamic code E.g. JavaPoet](#aula-16)
+* _22-04-2022_ - [Lesson 17 - `LoggerDynamic`](#aula-17)
 
 ---
 
@@ -240,3 +241,23 @@ assertTrue { cmp.compare(p4, p5) < 0 } // 11000 is < 17000
 </td>
 </tr>
 </table>
+
+
+## <a name="aula-16">Lesson 16 - Dynamic code E.g. JavaPoet</a>
+
+* JavaPoet API
+
+<a href="http://yuml.me/edit/80894579"><img src="javapoet.svg"></a>
+
+<a href="isel-LAE-2022-week6-meta-programming.pdf"><img src="isel-LAE-2022-week6-meta-programming.gif" width="300"></a>
+
+## <a name="aula-17">Lesson 17 - `LoggerDynamic`</a>
+
+* Refactoring Logger with new:
+  * `GetterProperty` and `GetterFunction` implementations of interface `Getter`
+  * `AbstactLogger` base class of `LoggerReflect` and `LoggerDynamic`
+* Skeleton for `buildGetterProperty(klass: KClass<*>, prop: KProperty<*>)` that
+  builds a custom implementation of `Getter` for given domain `klass` and
+  property `prop`.
+***
+[**Homework 5**](homework#homework-05---loggerdynamic-20-4-2022)
