@@ -19,6 +19,9 @@
 * _29-04-2022_ - Lesson 14 -  Lab 1 - [workout 2 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part2-dynamic.md)
 * _29-04-2022_ - Lesson 15 -  Lab 2 - [workout 2 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part2-dynamic.md)
 * _02-05-2022_ - [Lesson 20 - `LoggerDynamic`](#aula-20)
+* _06-05-2022_ - Lesson 21 -  Lab 3 - [workout 2 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part2-dynamic.md)
+* _06-05-2022_ - Lesson 22 -  Lab 4 - [workout 2 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part2-dynamic.md)
+
 
 ---
 
@@ -281,7 +284,7 @@ assertTrue { cmp.compare(p4, p5) < 0 } // 11000 is < 17000
 * Benchmark tests annotated with `@Benchmark`.
 * [JMH Gradle Plugin](https://github.com/melix/jmh-gradle-plugin)
 * `gradlew jmhJar`
-* `java -jar <path to JAR> -f 1 -wi 4 -i 4 -w 2 - r 2 -tu ms`:
+* `java -jar <path to JAR> -f 1 -wi 4 -i 4 -w 2 -r 2 -tu ms`:
   * `-f` - forks
   * `-wi` - warm-up iterations
   * `-i` - iterations
