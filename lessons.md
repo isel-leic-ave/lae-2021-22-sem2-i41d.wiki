@@ -351,7 +351,7 @@ reference on top of the stack.
 
 |Types|Java|Kotlin|
 |----|----|---|
-|Primitive|`int`, `long`, `double`, ...| `Int`, `Long`, `Double`, ...|
+|Value|`int`, `long`, `double`, ...| `Int`, `Long`, `Double`, ...|
 |Reference|`Integer`, `Long`, `Double`, ...| `Int?`, `Long?`, `Double?`, ...|
 
 ## <a name="aula-24">Lesson 24 - Optimizing `LoggerDynamic` to avoid boxing</a>
