@@ -437,5 +437,4 @@ public inline fun <T, C : MutableCollection<in T>> Iterable<T>.filterTo(destinat
            destination.add(element)
     return destination
 }
-
 ```
