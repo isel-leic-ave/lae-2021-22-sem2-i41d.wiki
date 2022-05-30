@@ -30,7 +30,7 @@
 * _23-05-2022_ - [Lesson 29 - Exercises with lazy sequences](#aula-29)
 * _27-05-2022_ - Lesson 30 -  Lab 1 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
 * _27-05-2022_ - Lesson 31 -  Lab 2 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
-* _30-05-2022_ - [Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`](#aula-29)
+* _30-05-2022_ - [Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`](#aula-32)
 
 ---
 
