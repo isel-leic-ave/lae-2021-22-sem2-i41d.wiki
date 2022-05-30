@@ -27,6 +27,10 @@
 * _16-05-2022_ - [Lesson 26 - Sequences, `Iterable` and Generics](#aula-26)
 * _20-05-2022_ - [Lesson 27 - Inline functions and Reified type parameters](#aula-27)
 * _20-05-2022_ - [Lesson 28 - `Iterable<T>` lazy implementation and Sequence `yield`](#aula-28)
+* _23-05-2022_ - [Lesson 29 - Exercises with lazy sequences](#aula-29)
+* _27-05-2022_ - Lesson 30 -  Lab 1 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
+* _27-05-2022_ - Lesson 31 -  Lab 2 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
+* _30-05-2022_ - [Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`](#aula-29)
 
 ---
 
@@ -455,7 +459,7 @@ public inline fun <T, C : MutableCollection<in T>> Iterable<T>.filterTo(destinat
 * Inline functions and [Reified type parameters](https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters)
   to allow the use of `T::class`
 
-## <a name="aula-27">Lesson 28 - `Iterable<T>` lazy implementation and Sequence `yield`</a>
+## <a name="aula-28">Lesson 28 - `Iterable<T>` lazy implementation and Sequence `yield`</a>
 
 * **Approach 4** -`Iterable<T>` lazy implementation of `convertLazy` and `filterLazy`
 * Comparing the number of calls to `transform` between an _eager_ and _lazy_ pipeline.
@@ -469,3 +473,58 @@ fun <T, R> Sequence<T>.convert(transform: (T) -> R) = sequence {
 ```
 ***
 * Slides [isel-LAE-2022-week9-sequences.pdf](isel-LAE-2022-week9-sequences.pdf)
+
+## <a name="aula-29">Lesson 29 - Exercises with lazy sequences</a>
+
+1. `fun <T> Sequence<T>.concat(other: Sequence<T>) = Sequence<T>`
+2. `fun <T : Any?> Sequence<T>.collapse() = Sequence<T>`
+3. `fun <T> Sequence<T>.window(size: Int) = Sequence<Sequence<T>>`
+
+## <a name="aula-32">Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`</a>
+
+* [_Garbage
+Collection_](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#t2) - "_process of looking at **heap memory**, identifying which objects are **in use** and which are not, and deleting the **unused** objects._"
+* Unused object, or _unreferenced_ object.
+* In use object, or a _referenced_ object:
+  * "_some part of your program still maintains a pointer to that object._"
+  * Referenced by a _root_ or belongs to a graph with a _root_ reference.
+  * _root reference_: 
+    * _Local_ variables - stored in the stack of a thread.
+    * _Static_ variables - belong to  the class type stored in _permanent_ generation.
+* GC basic process: 1. _Marking_ and 2. _Deletion_.
+* _Deletion_ approaches:
+  * Normal Deletion => holds a list to free spaces. !! memory allocation slower !!
+  *  Deletion with _Compacting_ => move referenced objects together ++ makes new memory allocation faster !!! longer garbage collection time !!!
+* _Generational Garbage Collection_:
+  * Most objects are short lived => GC is more effective in younger generations.
+  * Enhance the performance
+* [JVM Generations](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#t3):
+  * _Young Generation_ is where all new objects are allocated and aged.
+  * _Old Generation_ is used to store long surviving objects.
+  * _Permanent generation_ contains metadata, classes and methods.
+* "_Stop the World_" events:
+  * _minor garbage collection_ - collects the _young generation_.
+  * _major garbage collection_ - collects the _old generation_.
+* _Young Generation_ process: Eden, Survivor Space 0 and Survivor Space 1.
+***
+* [Finalization](https://www.oracle.com/technical-resources/articles/javase/finalization.html) - used to reclaim **_native resources_** associated with an object.
+* Lifetime of a _finalizable_ object: 
+  1. created
+  2. unreachable 
+  3. added to _finalization queue_ 
+  4. _finalized_ (_closed_)
+  5. GC deleted
+* Finalization can delay the GC
+* [Avoid Memory-Retention Problems When Subclassing](https://www.oracle.com/technical-resources/articles/javase/finalization.html)
+* Demo `FileStream` keeping a handle to a native resource.
+* Avoid using:
+  * [`System.gc()`](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/System.html#gc())
+  * [`System.runFinalization()`](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/System.html#runFinalization())
+***
+* [The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
+* A _resource_ is an object that must be _closed_ after use.
+* [Kotlin `use{}` extension](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/use.html)
+***
+* [`Cleaner`](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ref/Cleaner.html) - manage cleaning actions.
+*  Explicitly invoke the `clean()` method when the object is closed or no longer needed.
+*  If the `close()` method is not called, the cleaning action is called by the `Cleaner`.
