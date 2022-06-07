@@ -31,7 +31,9 @@
 * _27-05-2022_ - Lesson 30 -  Lab 1 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
 * _27-05-2022_ - Lesson 31 -  Lab 2 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
 * _30-05-2022_ - [Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`](#aula-32)
-
+* _03-06-2022_ - Lesson 33 -  Lab 3 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
+* _03-06-2022_ - Lesson 34 -  Lab 4 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
+* _06-06-2022_ - Lesson 35 - `Cleaner`
 ---
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
@@ -480,7 +482,7 @@ fun <T, R> Sequence<T>.convert(transform: (T) -> R) = sequence {
 2. `fun <T : Any?> Sequence<T>.collapse() = Sequence<T>`
 3. `fun <T> Sequence<T>.window(size: Int) = Sequence<Sequence<T>>`
 
-## <a name="aula-32">Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`</a>
+## <a name="aula-32">Lesson 32 - Garbage Collection, `AutoCloseable`</a>
 
 * [_Garbage
 Collection_](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#t2) - "_process of looking at **heap memory**, identifying which objects are **in use** and which are not, and deleting the **unused** objects._"
@@ -524,7 +526,11 @@ Collection_](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc0
 * [The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
 * A _resource_ is an object that must be _closed_ after use.
 * [Kotlin `use{}` extension](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/use.html)
-***
+
+## <a name="aula-35">Lesson 35 - `Cleaner`</a>
+
 * [`Cleaner`](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ref/Cleaner.html) - manage cleaning actions.
+   * `public Cleanable register(Object obj, Runnable action)` - Registers an object and a cleaning action, i.e. `Runnable`
+   * `Cleanable` has a single method `clean()` that runs the cleaning action and unregisters the cleanable.
 *  Explicitly invoke the `clean()` method when the object is closed or no longer needed.
 *  If the `close()` method is not called, the cleaning action is called by the `Cleaner`.
