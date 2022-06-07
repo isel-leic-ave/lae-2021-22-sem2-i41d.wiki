@@ -33,7 +33,7 @@
 * _30-05-2022_ - [Lesson 32 - Garbage Collection, `AutoCloseable` and `Cleaner`](#aula-32)
 * _03-06-2022_ - Lesson 33 -  Lab 3 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
 * _03-06-2022_ - Lesson 34 -  Lab 4 - [workout 3 Jsonaif](https://github.com/isel-leic-ave/jsonaif/blob/main/assignments/jsonaif-part3-sequences-and-generics.md)
-* _06-06-2022_ - Lesson 35 - `Cleaner`
+* _06-06-2022_ - [Lesson 35 - `Cleaner`](#aula-35)
 ---
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
